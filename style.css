@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111a28;
+}
+
+/* The main loading screen container */
+#loading-ui {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* The logo container to hold Canvas and the 'R' */
+#logo-container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+/* The 'R' letter element */
+#r-letter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 52px;
+    font-weight: 600;
+    color: #111a28;
+    opacity: 0;
+}
